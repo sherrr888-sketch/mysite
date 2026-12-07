@@ -1,0 +1,5 @@
+# Qidiruv tizimlari uchun: butun sayt ochiq, xarita manzili pastda
+User-agent: *
+Allow: /
+
+Sitemap: https://muhandishizmati.uz/sitemap.xml
