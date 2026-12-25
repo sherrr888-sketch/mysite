@@ -623,3 +623,8 @@ footer{
   .btn{flex:1 1 100%;justify-content:center}
   .hero-actions .btn{flex:0 0 auto}
 }
+/* Kichik telefon: menyuning oxirgi havolasi (Aloqa) kesilmasin */
+@media(max-width:400px){
+  .topbar nav{gap:8px}
+  .topbar nav a{font-size:12px}
+}
